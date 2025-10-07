@@ -1,0 +1,412 @@
+nav {
+    left: 0;
+    right: 0;
+    background-color: black;
+    z-index: 200;
+    border-bottom: .5px solid white;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+#newtext {
+    color: white;
+    transition: color 0.3s;
+}
+
+nav.scrolled {
+    background-color: white !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    border-bottom: .5px solid #e0e0e0;
+}
+
+nav.scrolled #newtext,
+nav.scrolled .nav-link,
+nav.scrolled .navbar-brand {
+    color: #222 !important;
+}
+
+nav.scrolled .nav-link.disabled {
+    color: #888 !important;
+}
+
+nav.scrolled img {
+    filter: brightness(0) invert(1);
+    transition: filter 0.3s;
+}
+body {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.section-one {
+    background-image: url(./imgi_104_pro_marketing_banner_2x.png);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+nav {
+    left: 0;
+    right: 0;
+    background-color: black;
+    z-index: 200;
+    border-bottom: .5px solid white;
+}
+
+#newtext {
+    color: white;
+}
+
+.search {
+    background-color: #4d4e4d;
+    border-radius: 30px;
+    width: 25vw;
+}
+
+input.form-control::placeholder {
+    color: white;
+}
+
+.start-button {
+    width: 10vw;
+    background: linear-gradient(to right, #0173fd, #0025be);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    height: 5vh;
+}
+
+.sign-button {
+    width: 6vw;
+    background-color: white;
+    border: none;
+    border-radius: 30px;
+    color: #095dff;
+    height: 4vh;
+}
+
+.accelerate {
+    font-weight: 600;
+    font-size: 80px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+/* Make buttons stay side-by-side on small screens but allow wrapping if absolutely necessary */
+@media (max-width: 576px) {
+    .hero-actions {
+        gap: 0.5rem;
+        justify-content: center;
+    }
+    .hero-actions .btn {
+        flex: 0 0 auto;
+        white-space: normal;
+        font-size: 0.95rem;
+        padding-left: 0.8rem;
+        padding-right: 0.8rem;
+    }
+    .hero-actions .btn + .btn {
+        margin-top: 0; /* prevent stacking margin from mt-5 in HTML */
+    }
+}
+
+/* If the screen is extremely narrow, allow the buttons to stack but keep spacing */
+@media (max-width: 360px) {
+    .hero-actions {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .hero-actions .btn {
+        width: 100%;
+    }
+}
+
+/* Make both hero buttons full-width and stacked on small phones (<=576px) */
+@media (max-width: 576px) {
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .hero-actions .btn {
+        width: calc(100% - 2rem); /* full viewport width minus side padding */
+        display: inline-block;
+        margin-left: 1rem;
+        margin-right: 1rem;
+        box-sizing: border-box;
+    }
+}
+
+.second-container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fefeff;
+}
+
+.text-purple {
+    color: #9b59b6;
+}
+
+.bg-purple-light {
+    background-color: #f3e6f9;
+}
+
+.border-purple {
+    border: 1px solid #e5ccf3;
+}
+
+.feature-card {
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card:hover.border-primary-subtle {
+    box-shadow: 0 0 25px rgba(0, 123, 255, 0.3);
+}
+
+.feature-card:hover.border-success-subtle {
+    box-shadow: 0 0 25px rgba(40, 167, 69, 0.3);
+}
+
+.feature-card:hover.border-purple {
+    box-shadow: 0 0 25px rgba(155, 89, 182, 0.3);
+}
+
+.section-three {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f2f6ff;
+    /* border: 1px solid black; */
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icon-box {
+    border: 1px solid #0025be;
+    padding: 15px 15px 15px 15px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.blue {
+    background: linear-gradient(to right, #0179fd, #0028c5);
+    height: 25vh;
+}
+
+.blue h1 {
+    font-size: 70px;
+}
+
+.section-four {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f3faf3;
+    /* border: 1px solid black; */
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icon-box2 {
+    border: 1px solid #29a425;
+    padding: 15px 15px 15px 15px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.green {
+    background: linear-gradient(to right, #29a425, #0b7508);
+    height: 25vh;
+}
+
+.green h1 {
+    font-size: 70px;
+}
+
+.section-five {
+    background-color: #fbf4fb;
+    width: 100%;
+    min-height: 100vh;
+    /* border: 1px solid black; */
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icon-box3 {
+    border: 1px solid #b125c0;
+    padding: 15px 15px 15px 15px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.section-six h1 {
+    font-size: 60px;
+}
+
+
+.carousel-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    overflow-x: auto; /* Enable horizontal scroll on small screens */
+    scrollbar-width: thin;
+    scrollbar-color: #0057ff #f2f6ff;
+}
+
+.responsive-card {
+    flex: 0 0 25rem; /* Fixed width for each card */
+    max-width: 25rem;
+    min-width: 18rem;
+    height: 370px;
+    background-color: #fff;
+}
+
+@media (max-width: 1200px) {
+    .responsive-card {
+        flex: 0 0 20rem;
+        max-width: 20rem;
+        min-width: 15rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .carousel-flex {
+        gap: 0.5rem;
+    }
+    .responsive-card {
+        flex: 0 0 16rem;
+        max-width: 16rem;
+        min-width: 12rem;
+        height: 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel-flex {
+        justify-content: flex-start;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .responsive-card {
+        flex: 0 0 85vw;
+        max-width: 85vw;
+        min-width: 70vw;
+        height: auto;
+    }
+    .circle-btn.carousel-control-prev,
+    .circle-btn.carousel-control-next {
+        top: -40px;
+        width: 32px;
+        height: 32px;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .responsive-card {
+        flex: 0 0 95vw;
+        max-width: 95vw;
+        min-width: 90vw;
+        height: auto;
+    }
+}
+
+/* Carousel controls (buttons above) */
+.circle-btn.carousel-control-prev,
+.circle-btn.carousel-control-next {
+    position: absolute;
+    top: -50px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #0057ff;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-btn.carousel-control-prev:hover,
+.circle-btn.carousel-control-next:hover {
+    background: #003ec4;
+}
+
+.section-seven {
+    background-color: #fafbff;
+    padding-top: 50px;
+}
+.section-seven h1{
+    font-size: 60px;
+}
+.small-blue{
+    background: linear-gradient(to right, #0179fd, #0028c5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 5px 5px 5px;
+}
+.section-eight{
+    padding-top: 30px;
+    padding-right: 30px;
+    align-items: center;
+}
+
+/* Remove horizontal overflow and make wide elements responsive on small screens */
+@media (max-width: 768px) {
+    html, body {
+        overflow-x: hidden;
+    }
+    .section-one {
+        background-position: center top;
+        height: auto;
+        min-height: 60vh;
+    }
+    .section-one .accelerate {
+        font-size: 6.5vw;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    .carousel-flex {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+    .responsive-card {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+    .search {
+        width: 55vw; /* reduce search width on small screens */
+    }
+}
+
+@media (max-width: 576px) {
+    html, body {
+        overflow-x: hidden;
+    }
+    .start-button, .sign-button {
+        width: auto; /* allow buttons to size naturally inside hero */
+    }
+    .section-one {
+        padding: 1.5rem 0.5rem;
+    }
+}
