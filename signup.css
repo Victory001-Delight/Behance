@@ -1,41 +1,37 @@
 nav {
     left: 0;
     right: 0;
-    background-color: black;
+    background-color: white;
     z-index: 200;
-    border-bottom: .5px solid white;
+    border-bottom: .5px solid #e6e6e6;
     transition: background-color 0.3s, box-shadow 0.3s;
 }
 
 #newtext {
-    color: white;
+    color: #111;
     transition: color 0.3s;
-}
-
-nav.scrolled {
-    background-color: white !important;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-    border-bottom: .5px solid #e0e0e0;
-}
-
-nav.scrolled #newtext,
-nav.scrolled .nav-link,
-nav.scrolled .navbar-brand {
-    color: #222 !important;
-}
-
-nav.scrolled .nav-link.disabled {
-    color: #888 !important;
-}
-
-nav.scrolled img {
-    filter: brightness(0) invert(1);
-    transition: filter 0.3s;
 }
 body {
     max-width: 100%;
     margin: 0;
     padding: 0;
+}
+
+/* Global box-sizing so padding calculations are predictable */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Add horizontal padding on small screens to the whole page */
+@media (max-width: 768px) {
+    body {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .container, .container-fluid {
+        padding-left: 0;
+        padding-right: 0;
+    }
 }
 
 .section-one {
