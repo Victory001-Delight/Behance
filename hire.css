@@ -1,0 +1,532 @@
+nav {
+    left: 0;
+    right: 0;
+    background-color: white;
+    z-index: 200;
+    border-bottom: .5px solid #e6e6e6;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+#newtext {
+    color: #111;
+    transition: color 0.3s;
+}
+
+body {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+#newtext {
+    color: white;
+}
+
+.search {
+    background-color: #4d4e4d;
+    border-radius: 30px;
+    width: 25vw;
+}
+
+input.form-control::placeholder {
+    color: white;
+}
+
+.start-button {
+    width: 10vw;
+    background: linear-gradient(to right, #0173fd, #0025be);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    height: 5vh;
+}
+
+.sign-button {
+    width: 6vw;
+    background-color: white;
+    border: none;
+    border-radius: 30px;
+    color: #095dff;
+    height: 4vh;
+}
+
+/* Remove horizontal scrollbar on small screens caused by overflowing elements
+   - hide page-level horizontal scrollbar while keeping internal overflow scrollable
+   - visually hide scrollbars for specific overflow containers (carousel, nav chips)
+*/
+@media (max-width: 768px) {
+
+    html,
+    body {
+        overflow-x: hidden !important;
+    }
+
+    /* Keep internal horizontal scrolling for carousels / chips, but hide the scrollbar visuals */
+    .carousel-flex,
+    nav+nav,
+    .d-flex.overflow-x-auto {
+        -ms-overflow-style: none;
+        /* IE and Edge */
+        scrollbar-width: none;
+        /* Firefox */
+    }
+
+    .carousel-flex::-webkit-scrollbar,
+    nav+nav::-webkit-scrollbar,
+    .d-flex.overflow-x-auto::-webkit-scrollbar {
+        display: none;
+        /* Safari and Chrome */
+        width: 0;
+        height: 0;
+    }
+}
+
+.accelerate {
+    font-weight: 600;
+    font-size: 80px;
+}
+
+.start-button {
+    width: 10vw;
+    background: linear-gradient(to right, #0173fd, #0025be);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    height: 5vh;
+}
+
+.sign-button {
+    width: 6vw;
+    background-color: white;
+    border: none;
+    border-radius: 30px;
+    color: #095dff;
+    height: 4vh;
+}
+
+.sign-button {
+    width: 6vw;
+    background-color: white;
+    border: none;
+    border-radius: 30px;
+    color: #095dff;
+    height: 4vh;
+}
+
+/* Responsive rules for the second navbar (the nav right after the main navbar)
+   - Adds comfortable left/right padding on small screens
+   - Allows horizontal scrolling when items don't fit
+   - Keeps links readable and prevents them from touching the edges
+*/
+nav+nav,
+.second-nav {
+    box-sizing: border-box;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* Tablet and smaller: allow horizontal scroll and align items to start */
+@media (max-width: 768px) {
+
+    nav+nav,
+    .second-nav {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: flex-start !important;
+        gap: 1rem;
+        white-space: nowrap;
+    }
+
+    nav+nav a,
+    .second-nav a {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+}
+
+/* Small phones: slightly reduce padding and gaps so content fits nicely */
+@media (max-width: 480px) {
+
+    nav+nav,
+    .second-nav {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+        gap: 0.75rem;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    nav+nav a,
+    .second-nav a {
+        font-size: 0.95rem;
+    }
+}
+
+.sign-button {
+    width: 6vw;
+    background-color: white;
+    border: none;
+    border-radius: 30px;
+    color: #095dff;
+    height: 4vh;
+}
+
+.looking {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    background-color: #ebf1ff;
+}
+
+.illustrator::placeholder {
+    color: #6297ff;
+}
+
+.arrow {
+    margin-left: 140px;
+}
+
+.img {
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 24vh;
+    width: 20vw;
+    min-width: 250px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    margin-top: 50px;
+    flex-direction: column;
+}
+
+.img:hover {
+    transform: scale(1.06);
+}
+
+.img-hover {
+    display: none;
+}
+
+.img:hover .img-hover {
+    display: block;
+}
+
+.img1 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        /* Dark overlay */
+        url(images/imgi_234_hire-landing-graphic-design.png);
+    /* Image */
+    background-size: cover;
+    background-position: center;
+}
+
+.img2 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        /* Dark overlay */
+        url(images/imgi_249_hire-landing-cat-logo-design.png);
+    /* Image */
+    background-size: cover;
+    background-position: center;
+}
+
+.img3 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        /* Dark overlay */
+        url(images/imgi_238_hire-landing-cat-branding.png);
+    /* Image */
+    background-size: cover;
+    background-position: center;
+}
+
+.img4 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        /* Dark overlay */
+        url(images/imgi_253_hire-landing-cat-web.png);
+    /* Image */
+    background-size: cover;
+    background-position: center;
+}
+
+.img5 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        /* Dark overlay */
+        url(images/imgi_242_hire-landing-cat-social.png);
+    /* Image */
+    background-size: cover;
+    background-position: center;
+}
+
+.img6 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        /* Dark overlay */
+        url(images/imgi_244_hire-landing-cat-illustration.png);
+    /* Image */
+    background-size: cover;
+    background-position: center;
+}
+
+.img7 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        /* Dark overlay */
+        url(images/imgi_259_hire-landing-cat-architecture.png);
+    /* Image */
+    background-size: cover;
+    background-position: center;
+}
+
+.img8 {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        /* Dark overlay */
+        url(images/imgi_261_hire-landing-cat-uiux.png);
+    /* Image */
+    background-size: cover;
+    background-position: center;
+}
+
+.our-freelancers-section {
+    padding: 80px 0;
+    background-color: #fafbff;
+}
+
+.section-header {
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.carousel-container {
+    position: relative;
+    padding: 0 60px;
+}
+
+.freelancer-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin: 0 12px;
+    border: 1px solid #e7e7e7;
+}
+
+.freelancer-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.freelancer-cover {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.freelancer-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.freelancer-card:hover .freelancer-cover img {
+    transform: scale(1.05);
+}
+
+.freelancer-profile {
+    padding: 20px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.profile-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #191919;
+    margin-bottom: 4px;
+}
+
+.profile-info p {
+    font-size: 13px;
+    color: #696969;
+    margin: 0;
+}
+
+.profile-stats {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: #696969;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.stat-item i {
+    font-size: 14px;
+}
+
+.profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    background-color: #f5f5f5;
+    color: #696969;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.verified-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #0057ff;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-left: 8px;
+}
+
+.verified-badge i {
+    font-size: 10px;
+}
+
+/* Custom Carousel Controls */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 48px;
+    height: 48px;
+    background-color: #fff;
+    border-radius: 50%;
+    border: 1px solid #e7e7e7;
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: #0057ff;
+    border-color: #0057ff;
+}
+
+.carousel-control-prev {
+    left: 0;
+}
+
+.carousel-control-next {
+    right: 0;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 20px;
+    height: 20px;
+    background-size: 20px;
+    filter: invert(0);
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+    filter: invert(1);
+}
+
+/* Carousel indicators */
+.carousel-indicators {
+    bottom: -50px;
+}
+
+.carousel-indicators button {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #d0d0d0;
+    border: none;
+    opacity: 1;
+}
+
+.carousel-indicators button.active {
+    background-color: #0057ff;
+    width: 24px;
+    border-radius: 4px;
+}
+
+.view-all-btn {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.view-all-btn .btn {
+    background-color: #0057ff;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 24px;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.view-all-btn .btn:hover {
+    background-color: #0046cc;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .section-header h2 {
+        font-size: 32px;
+    }
+
+    .carousel-container {
+        padding: 0 20px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 40px;
+        height: 40px;
+    }
+}
