@@ -12,112 +12,107 @@
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg position-sticky-top top-0 start-0 bg-white">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <a class="navbar-brand me-auto" id="newtext" href="#"><img src="images/black behance.png" alt=""
-                    width="100px"></a>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-5">
-                    <li class="nav-item">
-                        <a class="nav-link active text-black fw-semibold" aria-current="page" href="#">Explore</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-black fw-semibold" href="#">Find Jobs</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-black fw-semibold" href="#" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">
-                            Hire Freelancers
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item text-black d-flex gap-2 align-items-center ps-3" href="#"><img
+    <header class="position-sticky top-0 w-100">
+        <nav class="navbar navbar-expand-lg start-0 bg-white">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <a class="navbar-brand me-auto" id="newtext" href="explore.html"><img src="images/black behance.png"
+                        alt="" width="100px"></a>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-5">
+                        <li class="nav-item">
+                            <a class="nav-link active text-black fw-semibold" aria-current="page"
+                                href="explore.html">Explore</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-black fw-semibold"
+                                href="https://www.behance.net/joblist?tracking_source=nav20">Find Jobs</a>
+                        </li>
+                        <li class="nav-item dropdown parent-drop">
+                            <a class="nav-link dropdown-toggle fw-semibold text-black" href="hire.html" aria-expanded="false" id="">
+                                Hire Freelancers
+                            </a>
+                            <ul class="drop p-3">
+                                <a class="dropdown-item text-black d-flex gap-2 align-items-center" href="#"><img
                                         src="images/eos-icons--project-outlined.png" alt="" width="17px">My
-                                    Freelance Projects</a></li>
-                            <li><a class="dropdown-item text-black d-flex gap-2 align-items-center ps-3" href="#"><img
+                                    Freelance Projects</a>
+                                <a class="dropdown-item text-black d-flex gap-2 align-items-center" href="#"><img
                                         src="images/bitcoin-icons--search-filled.png" alt=""> Find
-                                    Creatives</a></li>
-                            <li><a class="dropdown-item text-black d-flex gap-2 align-items-center ps-3" href="#"><img
+                                    Creatives</a>
+                                <a class="dropdown-item text-black d-flex gap-2 align-items-center" href="#"><img
                                         src="images/bi--info-circle.png" alt="" width="17px"> Hiring on
-                                    Behance</a></li>
-                            <li><a class="dropdown-item text-black d-flex gap-2 align-items-center ps-3" href="#"><img
+                                    Behance</a>
+                                <a class="dropdown-item text-black d-flex gap-2 align-items-center" href="#"><img
                                         src="images/bi--plus-circle.png" alt="" width="17px"> Find
-                                    Creatives</a></li>
-                            <li>
+                                    Creatives</a>
                                 <hr class="dropdown-divider">
-                            </li>
-                            <div style="line-height: normal;">
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Logo Designers</a>
-                                </li>
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Brand Designers</a>
-                                </li>
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Website
-                                        Designers</a></li>
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Illustrators</a>
-                                </li>
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Social Media
-                                        Designers</a></li>
-                            </div>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link disabled fw-light" id="newtext" aria-disabled="true">|</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-black fw-semibold" href="#" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">
-                            Career Resources
-                        </a>
-                        <ul class="dropdown-menu" style="line-height: normal;">
-                            <li><a class="dropdown-item text-black" href="#">Overview</a></li>
-                            <li><a class="dropdown-item text-black" href="#">Career Guides</a></li>
-                            <li><a class="dropdown-item text-black" href="#">Commissioned Projects</a></li>
-                            <li><a class="dropdown-item text-black" href="#">Creative Apprenticeship Projects</a>
-                            </li>
-                        </ul>
-                    </li>
-                </ul>
-                <div class="d-flex gap-3 align-items-center">
-                    <button class="start-button" type="submit">Start Free Trial</button>
-                    <button class="sign-button fw-semibold" type="submit">Sign In</button>
-                    <img src="images/imgi_101_default.png" alt="" width="80px">
+                                <div class="p-2">
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Logo Designers</a>
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Brand Designers</a>
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Website
+                                        Designers</a>
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Illustrators</a>
+
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Social Media
+                                        Designers</a>
+                                </div>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div class="d-flex gap-3 align-items-center">
+                        <button class="start-button" type="submit"><a href="index.html"
+                                class="text-white text-decoration-none">Start Free Trial</a></button>
+                        <button class="sign-button fw-semibold" type="submit">Sign In</button>
+                        <img src="images/imgi_101_default.png" alt="" width="80px">
+                    </div>
                 </div>
             </div>
-        </div>
-    </nav>
-    <!-- Second nav -->
-    <nav class="d-flex align-items-center justify-content-center gap-4 bg-white border border-1 border-dark-subtle p-3">
-        <a class="text-black d-flex gap-2 align-items-center ps-3"
-            href="https://www.behance.net/hire/dashboard/projects"><img src="images/eos-icons--project-outlined.png" alt=""
-                width="17px">My
-            Freelance Projects</a>
-        <a class="text-black d-flex gap-2 align-items-center ps-3" href="https://www.behance.net/hire/browse"><img
-                src="images/bitcoin-icons--search-filled.png" alt=""> Find
-            Creatives</a>
-        <a class="text-black d-flex gap-2 align-items-center ps-3" href="https://www.behance.net/hire?from=subnav"><img
-                src="images/bi--info-circle.png" alt="" width="17px"> Hiring on
-            Behance</a>
-        <a class="text-black d-flex gap-2 align-items-center ps-3"
-            href="https://www.behance.net/hire/createProjectFlow"><img src="images/bi--plus-circle.png" alt="" width="17px">
-            Find
-            Creatives</a>
-    </nav>
-    <div class="hero d-flex flex-column align-items-center justify-content-center gap-4">
+        </nav>
+        <!-- Second nav -->
+        <nav
+            class="d-flex align-items-center justify-content-center gap-4 bg-white border border-1 border-dark-subtle p-3">
+            <a class="text-black d-flex gap-2 align-items-center ps-3"
+                href="https://www.behance.net/hire/dashboard/projects"><img src="images/eos-icons--project-outlined.png"
+                    alt="" width="17px">My
+                Freelance Projects</a>
+            <a class="text-black d-flex gap-2 align-items-center ps-3" href="https://www.behance.net/hire/browse"><img
+                    src="images/bitcoin-icons--search-filled.png" alt=""> Find
+                Creatives</a>
+            <a class="text-black d-flex gap-2 align-items-center ps-3"
+                href="https://www.behance.net/hire?from=subnav"><img src="images/bi--info-circle.png" alt=""
+                    width="17px"> Hiring on
+                Behance</a>
+            <a class="text-black d-flex gap-2 align-items-center ps-3"
+                href="https://www.behance.net/hire/createProjectFlow"><img src="images/bi--plus-circle.png" alt=""
+                    width="17px">
+                Find
+                Creatives</a>
+        </nav>
+    </header>
+    <div class="hero d-flex flex-column align-items-center justify-content-center gap-4 p-2">
         <h1 class="text-center display-2 fw-bold mt-4">Hire The World’s Best <br> Freelancers on Behance</h1>
         <div class="text-center">
             <span class="text-center text-black">Skip the search. Get instant AI-powered matches. <a
                     href="https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html"
                     class="text-black text-center"> Adobe Generative AI Terms</a></span>
         </div>
-        <div class="d-flex p-2 px-2 ps-2 border border-1 border-dark-subtle rounded rounded-pill bg-white w-50">
+        <div
+            class="d-md-flex d-lg-flex d-xl-flex d-none p-2 px-2 ps-2 border border-1 border-dark-subtle rounded rounded-pill bg-white w-75">
             <div class=" looking text-primary p-2 ps-2 fw-semibold">I'm looking for</div>
             <input type="text" class="illustrator bg-none border-0 w-50 ms-4"
-                placeholder="an illustrator for my pet food company. bidget of $800">
+                placeholder="an illustrator for my pet food company. budget of $800">
             <img src="images/famicons--arrow-forward-circle-sharp.png" alt="" width="40px" class="arrow">
+        </div>
+        <!-- Phone Version -->
+        <div class="d-block d-md-block d-lg-none d-xl-none">
+            <span class="text-black text-start">I am looking for</span>
+            <input type="text" class="bg-white rounded-3 border-2 border-primary p-4 w-100 text-primary" placeholder="an illustrator for my pet food company. budget br
+             of $800">
+            <button class="rounded-pill bg-muted text-white border-0 w-100 mt-3">Create my project</button>
         </div>
         <small>By using Behance, you are agreeing to the Adobe <a href="https://www.adobe.com/go/terms"
                 class="text-black"> Terms of Use</a> and <a href="https://www.adobe.com/privacy.html"
@@ -226,7 +221,7 @@
     </div>
 
     <!-- hire freelancers -->
-    <section class="our-freelancers-section">
+    <section class="our-freelancers-section mt-5">
         <div class="container">
             <div class="section-header">
                 <h2 class="text-primary fs-4">Our Freelancers</h2>
@@ -237,413 +232,628 @@
                 <a href="" class="text-black text-decoration-none fw-semibold px-3">Illustrators</a>
                 <a href="" class="text-black text-decoration-none fw-semibold px-3">UI/UX Designers</a>
             </div>
-
-            <div class="carousel-container">
-                <div id="freelancersCarousel" class="carousel slide" data-bs-ride="carousel">
-                    <div class="carousel-inner">
-                        <!-- Slide 1 -->
-                        <div class="carousel-item active">
-                            <div class="row">
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover d-flex">
-                                            
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=1" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>Sarah Martinez <span class="verified-badge"><i
-                                                                class="fas fa-check"></i> Pro</span></h3>
-                                                    <p>Brand Designer</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>12.5k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>850</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>New York, US</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">Branding</span>
-                                                <span class="tag">Illustration</span>
-                                                <span class="tag">Typography</span>
-                                            </div>
-                                        </div>
+            <!-- carousel -->
+            <div class="carousel-container carousel slide w-100 mt-5" data-bs-ride="carousel" id="carousel-freelancers">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel-freelancers" data-bs-slide-to="0"
+                        class="active"></button>
+                    <button type="button" data-bs-target="#carousel-freelancers" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carousel-freelancers" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <!-- slide1 -->
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/imgi_10_045e37217071577.Y3JvcCwzMDY4LDI0MDAsNjgsMA.png" alt=""
+                                            width="110px">
+                                        <img src="images/imgi_11_b7e0f9230651361.Y3JvcCwzNjgyLDI4ODAsODIsMA.png" alt=""
+                                            width="110px">
+                                        <img src="images/imgi_12_fa003a230552350.Y3JvcCwxNTU0LDEyMTYsMzAsMA.png" alt=""
+                                            width="110px">
                                     </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover">
-                                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop"
-                                                alt="Portfolio">
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=12" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>James Chen</h3>
-                                                    <p>UI/UX Designer</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>8.2k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>654</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>London, UK</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">UI Design</span>
-                                                <span class="tag">Figma</span>
-                                                <span class="tag">Prototyping</span>
-                                            </div>
-                                        </div>
+                                    <div class="white">
+                                        <img src="images/white-removebg-preview.png" alt="" class="img-fluid w-100">
                                     </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover">
-                                            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800&h=600&fit=crop"
-                                                alt="Portfolio">
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=5" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>Emma Rodriguez <span class="verified-badge"><i
-                                                                class="fas fa-check"></i> Pro</span></h3>
-                                                    <p>Motion Designer</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>15.8k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>1.2k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>Barcelona, ES</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">Animation</span>
-                                                <span class="tag">After Effects</span>
-                                                <span class="tag">3D</span>
-                                            </div>
-                                        </div>
-                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Opedia Studio</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> Bangladesh .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">270 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Opedia</button>
                                 </div>
                             </div>
-                        </div>
-
-                        <!-- Slide 2 -->
-                        <div class="carousel-item">
-                            <div class="row">
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover">
-                                            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&h=600&fit=crop"
-                                                alt="Portfolio">
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=33" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>Michael Park</h3>
-                                                    <p>Product Designer</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>9.4k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>720</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>Seoul, KR</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">Product Design</span>
-                                                <span class="tag">UX Research</span>
-                                                <span class="tag">Wireframing</span>
-                                            </div>
-                                        </div>
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/imgi_105_f68b11233570583.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png"
+                                            alt="" width="110px">
+                                        <img src="images/imgi_106_da5846230645445.Y3JvcCwzMDQ5LDIzODUsNzg0LDA.png"
+                                            alt="" width="110px">
+                                        <img src="images/imgi_107_dbfed0233070725.Y3JvcCw0NjAyLDM2MDAsOTU2LDA.png"
+                                            alt="" width="110px">
                                     </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover">
-                                            <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?w=800&h=600&fit=crop"
-                                                alt="Portfolio">
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=20" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>Aisha Patel <span class="verified-badge"><i
-                                                                class="fas fa-check"></i> Pro</span></h3>
-                                                    <p>Illustrator</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>18.9k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>1.5k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>Mumbai, IN</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">Digital Art</span>
-                                                <span class="tag">Character Design</span>
-                                                <span class="tag">Procreate</span>
-                                            </div>
-                                        </div>
+                                    <div class="white">
+                                        <img src="images/numan.jpg" alt="" class="img-fluid w-100"
+                                            style="border-radius: 50%;">
                                     </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover">
-                                            <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=800&h=600&fit=crop"
-                                                alt="Portfolio">
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=68" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>David Kim</h3>
-                                                    <p>3D Artist</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>11.3k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>892</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>Toronto, CA</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">3D Modeling</span>
-                                                <span class="tag">Blender</span>
-                                                <span class="tag">Rendering</span>
-                                            </div>
-                                        </div>
-                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Numan Qadir</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> United Kingdom
+                                        .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">105 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Numan</button>
                                 </div>
                             </div>
-                        </div>
-
-                        <!-- Slide 3 -->
-                        <div class="carousel-item">
-                            <div class="row">
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover">
-                                            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800&h=600&fit=crop"
-                                                alt="Portfolio">
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=47" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>Olivia Brown <span class="verified-badge"><i
-                                                                class="fas fa-check"></i> Pro</span></h3>
-                                                    <p>Web Designer</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>14.7k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>1.1k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>Berlin, DE</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">Web Design</span>
-                                                <span class="tag">HTML/CSS</span>
-                                                <span class="tag">Responsive</span>
-                                            </div>
-                                        </div>
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/imgi_109_550240233491497.Y3JvcCw4OTksNzAzLDI0OSw0Mg.png" alt=""
+                                            width="110px">
+                                        <img src="images/imgi_110_f7a041233486725.Y3JvcCwxMTgwLDkyMywzNzEsNzg.png"
+                                            alt="" width="110px">
+                                        <img src="images/stud.webp" alt="" width="110px">
                                     </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover">
-                                            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800&h=600&fit=crop"
-                                                alt="Portfolio">
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=52" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>Lucas Silva</h3>
-                                                    <p>Art Director</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>21.2k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>1.8k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>São Paulo, BR</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">Art Direction</span>
-                                                <span class="tag">Creative Strategy</span>
-                                                <span class="tag">Campaign</span>
-                                            </div>
-                                        </div>
+                                    <div class="white">
+                                        <img src="images//studio.jpg" alt="" class="img-fluid w-100"
+                                            style="border-radius: 50%;">
                                     </div>
-                                </div>
-
-                                <div class="col-lg-4 col-md-6 mb-4">
-                                    <div class="freelancer-card">
-                                        <div class="freelancer-cover">
-                                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop"
-                                                alt="Portfolio">
-                                        </div>
-                                        <div class="freelancer-profile">
-                                            <div class="profile-header">
-                                                <div class="profile-avatar">
-                                                    <img src="https://i.pravatar.cc/150?img=25" alt="Avatar">
-                                                </div>
-                                                <div class="profile-info">
-                                                    <h3>Nina Wang <span class="verified-badge"><i
-                                                                class="fas fa-check"></i> Pro</span></h3>
-                                                    <p>Photographer</p>
-                                                </div>
-                                            </div>
-                                            <div class="profile-stats">
-                                                <div class="stat-item">
-                                                    <i class="fas fa-eye"></i>
-                                                    <span>19.5k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-thumbs-up"></i>
-                                                    <span>1.6k</span>
-                                                </div>
-                                                <div class="stat-item">
-                                                    <i class="fas fa-map-marker-alt"></i>
-                                                    <span>Tokyo, JP</span>
-                                                </div>
-                                            </div>
-                                            <div class="profile-tags">
-                                                <span class="tag">Photography</span>
-                                                <span class="tag">Retouching</span>
-                                                <span class="tag">Editorial</span>
-                                            </div>
-                                        </div>
-                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Studio Moara</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> Indonesia .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">99 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Studio</button>
                                 </div>
                             </div>
                         </div>
                     </div>
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/tiago1.webp" alt="" width="110px">
+                                        <img src="images/tiago2.webp" alt="" width="110px">
+                                        <img src="images/tiago3" alt="" width="110px">
+                                    </div>
+                                    <div class="white">
+                                        <img src="images/tiago.png" alt="" class="img-fluid w-100"
+                                            style="border-radius: 50%;">
+                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Tiago Leitao</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> Portugal .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">87 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Tiago</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/sourav1" alt="" width="110px">
+                                        <img src="images/sourav2.webp" alt="" width="110px">
+                                        <img src="images/sourav3.webp" alt="" width="110px">
+                                    </div>
+                                    <div class="white">
+                                        <img src="images/SOURAV.jpg" alt="" class="img-fluid w-100"
+                                            style="border-radius: 50%;">
+                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Sourav M</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> India .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">82 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Sourav</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/imgi_129_3ebc4e235978293.Y3JvcCwzMDU2LDIzOTAsMTE0MiwzMDI.png"
+                                            alt="" width="110px">
+                                        <img src="images/zubair.webp" alt="" width="110px">
+                                        <img src="images/zubair3.webp" alt="" width="110px">
+                                    </div>
+                                    <div class="white">
+                                        <img src="images/zubair.jpg" alt="" class="img-fluid w-100"
+                                            style="border-radius: 50%;">
+                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Zubair Iqbal</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> United Kingdom
+                                        .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">70 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Zubair</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/imgi_168_69beb8229028997.Y3JvcCwxMzgwLDEwODAsMTAsMA.png" alt=""
+                                            width="110px">
+                                        <img src="images/imgi_167_66f8f9232849959.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png"
+                                            alt="" width="110px">
+                                        <img src="images/imgi_161_3da66e229212421.Y3JvcCwyNzYxLDIxNjAsNDAzLDA.png"
+                                            alt="" width="110px">
+                                    </div>
+                                    <div class="white">
+                                        <img src="images/chloe.jpg" alt="" class="img-fluid w-100"
+                                            style="border-radius: 50%;">
+                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Chloe Legoux</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> France .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">30 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Chloe</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/imgi_159_0f64d6225985541.Y3JvcCwyNzYxLDIxNjAsNTQwLDA.png"
+                                            alt="" width="110px">
+                                        <img src="images/imgi_164_dec382223575977.Y3JvcCwxMDAxNSw3ODM0LDk5LDA.png"
+                                            alt="" width="110px">
+                                        <img src="images/imgi_161_3da66e229212421.Y3JvcCwyNzYxLDIxNjAsNDAzLDA.png"
+                                            alt="" width="110px">
+                                    </div>
+                                    <div class="white">
+                                        <img src="images/sha.png" alt="" class="img-fluid w-100"
+                                            style="border-radius: 50%;">
+                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Sharif Hossain</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> Bangladesh .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">20 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Sharif</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div
+                                    class="card1 bg-white border border-1 border-dark-subtle shadow-sm rounded-3 p-2 pb-4 text-center">
+                                    <div class="d-flex gap-1">
+                                        <img src="images/imgi_163_518915205554561.Y3JvcCwxMDgwLDg0NCwwLDExNw.png" alt=""
+                                            width="110px">
+                                        <img src="images/imgi_164_dec382223575977.Y3JvcCwxMDAxNSw3ODM0LDk5LDA.png"
+                                            alt="" width="110px">
+                                        <img src="images/imgi_165_be3b89200553219.Y3JvcCwyNjAyLDIwMzUsMzczLDMyMg.png"
+                                            alt="" width="110px">
+                                    </div>
+                                    <div class="white">
+                                        <img src="images/yah.jpg" alt="" class="img-fluid w-100"
+                                            style="border-radius: 50%;">
+                                    </div>
+                                    <h6 class="fw-bold text-center mt-5">Zubair Iqbal</h6>
+                                    <span class="text-center"><img src="images/mdi--location.png" alt=""> United States
+                                        .
+                                        .
+                                        <span class="text-success text-center">Responds Quickly</span></span>
+                                    <button class="text-primary bg-white border-1 rounded-3 fw-semibold mt-3"
+                                        style="border-color: #e9f1ff;">26 Projects Completed</button> <br>
+                                    <button
+                                        class="bg-white text-black rounded-pill border border-1  border-dark-subtle w-100 mt-3">Hire
+                                        Yahia</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel-freelancers"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
 
-                    <!-- Carousel Controls -->
-                    <button class="carousel-control-prev" type="button" data-bs-target="#freelancersCarousel"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#freelancersCarousel"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel-freelancers"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+                <div class="mt-5 text-center">
+                    <button class="btn text-white bg-primary rounded rounded-pill mx-5">Get Started</button>
+                    <button
+                        class="btn text-black bg-white border border-1 border-dark-subtle rounded rounded-pill">Browse
+                        Freelancers</button>
+                </div>
+            </div>
+    </section>
+    <!-- How it works -->
+    <div class="d-flex flex-column align-items-center justify-content-between mt-5 pt-5"
+        style="background-color: #f6f9ff;">
+        <h5 class="text-primary fw-bold">How it works</h5>
+        <h1 class="text-black display-3 fw-bold text-center">Hiring on Behance <br>is easy & secure.</h1>
+        <div class="row align-items-center justify-content-between gap-">
+            <div
+                class="col-lg-4 col-12 d-flex flex-column align-items-center justify-content-between bg-white p-3 rounded-3 pb-0 border border-2 border-primary">
+                <img src="images/et--search.png" alt="">
+                <a href="" class="text-primary fw-semibold text-decoration-none">1. Review Recommendations</a>
+                <p class="fw-semibold">Share your requirements with recommended <br> freelancers, and Review their
+                    proposals</p>
+            </div>
+            <div class="col-lg-4 col-md-3 col-12 d-flex flex-column align-items-center justify-content-between bg-white p-3 rounded-3 pb-0"
+                style="cursor: pointer;">
+                <img src="images/streamline-sharp--user-collaborate-group.png" alt="" width="30px">
+                <a href="" class="fw-semibold text-black text-decoration-none">2. Hire & Collaborate</a>
+                <p class="fw-semibold">Start conversations, share files and join <br> video calls to discuss project
+                    details</p>
+            </div>
+            <div class="col-lg-4 col-md-3 col-12 d-flex flex-column align-items-center justify-content-between bg-white p-3 rounded-3 pb-0"
+                style="cursor: pointer;">
+                <img src="images/fluent--payment-48-regular.png" alt="" width="30px">
+                <a href="" class="fw-semibold text-black text-decoration-none">3. Pay securely on platform</a>
+                <p class="fw-semibold">Pay seamlessly with a debit or credit card on Behance</p>
+            </div>
+        </div>
+        <img src="images/imgi_259_hire-landing-how-1.png" alt="" width="1200px" class="mt-5 d-none d-md-flex d-lg-flex">
+    </div>
+    </div>
+    <!-- sucess carousel -->
+    <div class="section-six ps-3 w-100 mt-5">
+        <h4 style="color: #0057ff;">Success Stories</h4>
+        <h1 class="text-black fw-bold">See what clients are saying.</h1>
+        <h5 class="text-black fw-semibold">
+            Learn firsthand why 98% of clients recommend their Behance freelancer.</h5>
 
-                    <!-- Carousel Indicators -->
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#freelancersCarousel" data-bs-slide-to="0"
-                            class="active"></button>
-                        <button type="button" data-bs-target="#freelancersCarousel" data-bs-slide-to="1"></button>
-                        <button type="button" data-bs-target="#freelancersCarousel" data-bs-slide-to="2"></button>
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="false" style="width: 100%;">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="carousel-flex">
+                        <div class="responsive-card border rounded-4 p-4 d-flex flex-column justify-content-between">
+                            <p class="text-black">
+                                Behance Pro has been great. I have noticed I am getting
+                                <b class="text-black">more serious freelance inquiries</b> since signing up for Pro.
+                                <br><br>For me the best feature is the no fees on payments — that is a really big deal.
+                                <br>Most other marketplaces do a 50/50 split, but Behance pays out, so that was my main
+                                reason for going pro.
+                            </p>
+                            <div class="d-flex align-items-center mt-auto pt-3">
+                                <img src="images/imgi_11_harbor.png" class="rounded-circle me-2" width="40" height="40">
+                                <a class="fw-semibold text-black" href="https://www.behance.net/harborb">Harbor
+                                    Bickmore</a>
+                            </div>
+                        </div>
+
+                        <div class="responsive-card border rounded-4 p-4 d-flex flex-column justify-content-between">
+                            <p class="text-black">
+                                I have had Behance for more than ten years. I have seen many features and changes all
+                                these years and
+                                <b>a new giant leap for the best creative platform</b>.
+                            </p>
+                            <div class="d-flex align-items-center mt-auto pt-3">
+                                <img src="images/imgi_12_danny.png" class="rounded-circle me-2" width="40" height="40">
+                                <a class="fw-semibold text-black" href="#">Danny Ivan</a>
+                            </div>
+                        </div>
+
+                        <div class="responsive-card border rounded-4 p-4 d-flex flex-column justify-content-between">
+                            <p class="text-black">
+                                Behance has been <b class="text-black">my main source of clients this year.</b>
+                                I love Behance Pro, especially the analytics features — it's great for tweaking my
+                                portfolio and hashtags.
+                            </p>
+                            <div class="d-flex align-items-center mt-auto pt-3">
+                                <img src="images/imgi_13_kate.png" class="rounded-circle me-2" width="40" height="40">
+                                <a class="fw-semibold text-black" href="https://www.behance.net/kateanto">Kate Anto</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="carousel-flex">
+                        <div class="responsive-card border rounded-4 p-4 d-flex flex-column justify-content-between">
+                            <p class="text-black">
+                                I upgraded to 0% platform fees, and since then, selling assets on Behance
+                                has become one of <b class="text-black">my main sources of income</b>.
+                            </p>
+                            <div class="d-flex align-items-center mt-auto pt-3">
+                                <img src="images/imgi_14_silverstag.png" class="rounded-circle me-2" width="40"
+                                    height="40">
+                                <a class="fw-semibold text-black" href="https://www.behance.net/silverstag">SilverStag
+                                    Type Foundry</a>
+                            </div>
+                        </div>
+
+                        <div class="responsive-card border rounded-4 p-4 d-flex flex-column justify-content-between">
+                            <p class="text-black">
+                                No platform fees on projects has saved us
+                                <b class="text-black">hundreds of dollars on each project.</b>
+                            </p>
+                            <div class="d-flex align-items-center mt-auto pt-3">
+                                <img src="images/imgi_15_ulysses.png" class="rounded-circle me-2" width="40"
+                                    height="40">
+                                <small class="fw-semibold text-black">Ulysses Design Co</small>
+                            </div>
+                        </div>
+
+                        <div class="responsive-card border rounded-4 p-4 d-flex flex-column justify-content-between">
+                            <p class="text-black">
+                                The most valuable aspect of Behance Pro for us is the advanced analytics feature.
+                                These metrics, like search terms, location, and traffic sources, help us identify
+                                <b class="text-black">where to focus our design efforts</b> for maximum impact.
+                            </p>
+                            <div class="d-flex align-items-center mt-auto pt-3">
+                                <img src="images/imgi_18_dirty.png" class="rounded-circle me-2" width="40" height="40">
+                                <small class="fw-semibold text-black">Dirty Barn</small>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <div class="view-all-btn">
-                <button class="btn">View All Freelancers</button>
+            <!-- Floating navigation buttons -->
+            <button class="circle-btn carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                data-bs-slide="prev">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+            <button class="circle-btn carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                data-bs-slide="next">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+        </div>
+        <div class="mt-5 text-center">
+            <button class="btn text-white bg-primary rounded rounded-pill mx-5">Get Started</button>
+            <button class="btn text-black bg-white border border-1 border-dark-subtle rounded rounded-pill">Browse
+                Freelancers</button>
+        </div>
+    </div>
+    <!-- on behalf -->
+    <div style="background-color: #f8faff;" class="p-5">
+        <div
+            class="container rounded-5 bg-white d-flex flex-column align-items-center justify-content-center p-5 text-center">
+            <h1 class="text-black display-3 fw-bold text-center">Hiring on behalf <br> of your company?</h1>
+            <h5 class="text-black fw-light text-center">We’ll help you find the perfect freelancer with hand-picked <br>
+                recommendations.</h5>
+            <button class=" btn rounded-pill border-0 bg-primary mt-5 text-white ">Contact Us</button>
+        </div>
+    </div>
+    <!-- Hire confidently -->
+    <div class="confident w-100 d-block d-md-flex d-lg-flex flex-column p-5">
+        <h5 class="text-white fw-bold text-center">Hire Confidently</h5>
+        <h1 class="text-white fw-bold display-3 text-center">Tap into the world’s <br>
+            largest creative community.</h1>
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col-lg col-md-5 col-sm-10 stat-card ps-5 px-lg-5 mx-lg-3 my-2 my-md-2 my-lg-0">
+                    <h3 class="fw-bold text-white">50M+</h3>
+                    <p class="text-white">Over 50 million members in the Behance community</p>
+                </div>
+
+                <div class="col-lg col-md-5 col-sm-10 stat-card ps-5 px-lg-5 mx-lg-3 my-2 my-md-2 my-lg-0">
+                    <h3 class="fw-bold text-white">Billions</h3>
+                    <p class="text-white">Creative work gets seen billions of times every year on Behance</p>
+                </div>
+
+                <div class="col-lg col-md-5 col-sm-10 stat-card ps-5 px-lg-5 mx-lg-3 my-2 my-md-2 my-lg-0">
+                    <h3 class="fw-bold text-white">2006</h3>
+                    <p class="text-white">Founded in 2006, Behance has been a trusted network for over 15 years</p>
+                </div>
             </div>
         </div>
-    </section>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-
-</html>
+        <div class="mt-5 text-center d-sm-flex d-md-block d-lg-block gap-5">
+            <button class="btn text-black bg-white rounded rounded-pill mx-3 px-5">Get Started</button>
+            <button class="btn text-white bg-transparent border border-1 border-dark-subtle rounded rounded-pill">Browse
+                Freelancers</button>
+        </div>
+    </div>
+    <div class="penultimate bg-black p-5 d-sm-block d-md-flex d-lg-flex justify-content-between">
+        <div class="text-lg-start text-md-start text-center">
+            <h4 class="text-white">Browse more designers <br> available for hire</h4>
+            <a href="https://www.behance.net/hire/graphic-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Graphic Designers</a> <br>
+            <a href="https://www.behance.net/hire/brand-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Brand Designers</a> <br>
+            <a href="https://www.behance.net/hire/ui-ux-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">U/UX Designers</a> <br>
+            <a href="https://www.behance.net/hire/illustrators?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">illustrators</a> <br>
+            <a href="https://www.behance.net/hire/logo-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Logo Designers</a> <br>
+            <a href="https://www.behance.net/hire/interaction-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Interaction Designers</a> <br>
+            <a href="https://www.behance.net/hire/art-directors?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Art Directors</a> <br>
+            <a href="https://www.behance.net/hire/photographers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Photographers</a> <br>
+            <a href="https://www.behance.net/hire/web-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Web Designers</a> <br>
+            <a href="https://www.behance.net/hire/industrial-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Industrial Designers</a> <br>
+            <a href="https://www.behance.net/hire/architects?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Architects</a> <br>
+            <a href="https://www.behance.net/hire/motion-graphic-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Motion Graphic Designers</a> <br>
+            <a href="https://www.behance.net/hire/fashion-artists?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Fashion Artist</a> <br>
+            <a href="https://www.behance.net/hire/3d-artists?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">3D Artist</a> <br>
+            <a href="https://www.behance.net/hire/comic-artists?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Comic Artist</a> <br>
+        </div>
+        <div class="text-lg-start text-md-start text-center mt-lg-0 mt-md-0 mt-3">
+            <h4 class="text-white">Browse top creative <br> services</h4>
+            <a href="https://www.behance.net/hire/graphic-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Logo Design</a> <br>
+            <a href="https://www.behance.net/hire/brand-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Branding Services</a> <br>
+            <a href="https://www.behance.net/hire/ui-ux-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Social Media Designers</a> <br>
+            <a href="https://www.behance.net/hire/illustrators?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Website Design</a> <br>
+            <a href="https://www.behance.net/hire/logo-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">illustrations</a> <br>
+            <a href="https://www.behance.net/hire/interaction-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Packaging Design</a> <br>
+            <a href="https://www.behance.net/hire/art-directors?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Landing Page Design</a> <br>
+            <a href="https://www.behance.net/hire/photographers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">UI/UX Design</a> <br>
+            <a href="https://www.behance.net/hire/web-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Architecture & Interior Design</a> <br>
+            <a href="https://www.behance.net/hire/industrial-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Portraits</a> <br>
+            <a href="https://www.behance.net/hire/architects?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Comic & Character Design</a> <br>
+            <a href="https://www.behance.net/hire/motion-graphic-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Mentorship</a> <br>
+            <a href="https://www.behance.net/hire/fashion-artists?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Sound Design</a> <br>
+            <a href="https://www.behance.net/hire/3d-artists?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Invitation Design</a> <br>
+        </div>
+        <div class="text-lg-start text-md-start text-center mt-lg-0 mt-md-0 mt-3">
+            <h4 class="text-white">Hiring Freelancers on <br> Behance</h4>
+            <a href="https://www.behance.net/hire/graphic-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">How to Hire Freelance Artists on <br> Behance</a> <br>
+            <a href="https://www.behance.net/hire/brand-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">New Way To Hire Freelancers on <br> Behance: Book a Service</a> <br>
+            <a href="https://www.behance.net/hire/ui-ux-designers?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Hire Creative Talent for your Next <br> Freelance Project from Behance</a> <br>
+            <a href="https://www.behance.net/hire/illustrators?tracking_source=footer_secondary_hire_landing"
+                class="text-white fs-6">Help Center: Hiring on Behance</a> <br>
+        </div>
+        <div class="d-flex flex-column gap-3 text-lg-start text-md-start text-center mt-lg-0 mt-md-0 mt-3">
+            <div class="rounded-4 bg-dark p-5 d-flex flex-column gap-3">
+                <h4 class="text-white text-center">Looking for more <br> designers to hire? <br> Search all available
+                    full <br> time and freelance <br> designers now</h4>
+                <button class="bg-white text-black rounded-pill p-2 border-0">Start Searching now</button>
+            </div>
+            <div class="rounded-4 bg-dark p-5 d-flex flex-column gap-3">
+                <h4 class="text-white text-center">Hiring? We’ll help you <br> find a freelancer: get <br> matched with
+                    hand- <br>picked <br> recommendations.</h4>
+                <button class="bg-white text-black rounded-pill p-2 border-0">Contact Us now</button>
+            </div>
+        </div>
+    </div>
+    <div class="text-center p-3">
+        <b class="text-black">Upgrade to Behance Pro today: <span class="text-black fw-light">Get advanced analytics, a
+                custom portfolio website, and more features to grow your creative career.
+            </span> <a href="" class="fw-semibold text-decoration-none">Start your 7 day free trial</a></b>
+    </div>
+    <div class=" section-eight w-100% bg-black">
+        <div>
+            <div
+                class="text-lg-start text-md-start text-center mt-lg-0 mt-md-0 mt-3 d-lg-flex d-md-block d-block justify-content-between">
+                <div>
+                    <img src="images/behancelogo-removebg-preview.png" alt="" width="200vw">
+                </div>
+                <div>
+                    <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Built for Creatives</a>
+                    <br>
+                    <br>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Try Behance Pro</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Find Inspiration</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Get Hired</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Sell Creative Assets</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Sell Freelance Services</a>
+                </div>
+                <div>
+                    <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Find Talents</a> <br>
+                    <br>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Post a Job</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Graphic Designers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Photographers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Video Editors</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Web Designers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Illustrators</a>
+                </div>
+                <div>
+                    <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Behance</a> <br> <br>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">About Behance</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Adobe Portfolio</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Download the App</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Blog</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Careers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Help Centers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Contact Us</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Log In</a>
+                </div>
+                <div>
+                    <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Social</a> <br> <br>
+                    <a href="" class="text-white text-decoration-none d-block mb-3"><img
+                            src="images/mage--instagram-square.png" alt=""> Instagram</a>
+                    <a href="" class="text-white text-decoration-none mb-3 d-block"><img
+                            src="images/ant-design--twitter-circle-filled.png" alt=""> Twitter</a>
+                    <a href="" class="text-white text-decoration-none mb-3 d-block"><img
+                            src="images/basil--pinterest-outline.png" alt=""> Pinterest</a>
+                    <a href="" class="text-white text-decoration-none mb-3 d-block"><img
+                            src="images/ic--round-facebook.png" alt=""> Facebook</a>
+                    <a href="" class="text-white text-decoration-none mb-3 d-block"><img
+                            src="images/entypo-social--linkedin-with-circle.png" alt=""> LinkedIn</a>
+                </div>
+            </div>
+            <hr class="border border-1 border-white mx-auto">
+            <div class="d-none d-md-flex d-lg-flex d-xl-flex ps-5 align-items-center justify-content-between">
+                <img src="images/logos--adobe.png" alt="">
+                <div> <small class="text-white">© 2025 Adobe Inc. All rights reserved.</small></div>
+                <div class="d-flex gap-3">
+                    <a href="" class="text-white text-decoration-none">English</a>
+                    <a href="https://www.adobe.com/legal/terms.html" class="text-white text-decoration-none">TOU</a>
+                    <a href="https://www.adobe.com/privacy.html" class="text-white text-decoration-none">Privacy</a>
+                    <a href="https://www.behance.net/misc/community?tracking_source=footer_static_creatorProRoot"
+                        class="text-white text-decoration-none">Community</a>
+                </div>
+                <div><a href="" class="text-white text-decoration-none">Cookie Preferences</a></div>
+                <div> <a href="https://www.adobe.com/privacy/us-rights.html" class="text-white text-decoration-none">Do
+                        not sell or share my personal information</a></div>
+            </div>
+            <!-- Phone Version -->
+            <div
+                class="d-sm-flex d-md-none d-lg-none flex-column justify-content-center align-items-center text-center">
+                <img src="images/logos--adobe.png" alt="">
+                <div> <small class="text-white">© 2025 Adobe Inc. All rights reserved.</small></div>
+                <div class="d-flex gap-3 text-center justify-content-center">
+                    <a href="" class="text-white text-decoration-none">English</a>
+                    <a href="https://www.adobe.com/legal/terms.html" class="text-white text-decoration-none">TOU</a>
+                    <a href="https://www.adobe.com/privacy.html" class="text-white text-decoration-none">Privacy</a>
+                    <a href="https://www.behance.net/misc/community?tracking_source=footer_static_creatorProRoot"
+                        class="text-white text-decoration-none">Community</a>
+                </div>
+                <div><a href="" class="text-white text-decoration-none">Cookie Preferences</a></div>
+                <div> <a href="https://www.adobe.com/privacy/us-rights.html" class="text-white text-decoration-none">Do
+                        not sell or share my personal information</a></div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>

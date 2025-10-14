@@ -5,12 +5,28 @@ nav {
     z-index: 200;
     border-bottom: .5px solid #e6e6e6;
     transition: background-color 0.3s, box-shadow 0.3s;
+    padding: 0;
+    margin: 0;
+    z-index: 200;
+    border-bottom: .5px solid white;
+    top: 0;
 }
 
 #newtext {
     color: #111;
     transition: color 0.3s;
 }
+
+.drop {
+    position: absolute;
+    background-color: white;
+    display: none;
+}
+
+.parent-drop:hover .drop {
+    display: block !important; 
+} 
+
 body {
     max-width: 100%;
     margin: 0;
@@ -18,7 +34,9 @@ body {
 }
 
 /* Global box-sizing so padding calculations are predictable */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
@@ -28,7 +46,9 @@ body {
         padding-left: 1rem;
         padding-right: 1rem;
     }
-    .container, .container-fluid {
+
+    .container,
+    .container-fluid {
         padding-left: 0;
         padding-right: 0;
     }
@@ -41,14 +61,6 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-}
-
-nav {
-    left: 0;
-    right: 0;
-    background-color: black;
-    z-index: 200;
-    border-bottom: .5px solid white;
 }
 
 #newtext {
@@ -101,6 +113,7 @@ input.form-control::placeholder {
         gap: 0.5rem;
         justify-content: center;
     }
+
     .hero-actions .btn {
         flex: 0 0 auto;
         white-space: normal;
@@ -108,8 +121,10 @@ input.form-control::placeholder {
         padding-left: 0.8rem;
         padding-right: 0.8rem;
     }
-    .hero-actions .btn + .btn {
-        margin-top: 0; /* prevent stacking margin from mt-5 in HTML */
+
+    .hero-actions .btn+.btn {
+        margin-top: 0;
+        /* prevent stacking margin from mt-5 in HTML */
     }
 }
 
@@ -119,6 +134,7 @@ input.form-control::placeholder {
         flex-direction: column;
         gap: 0.5rem;
     }
+
     .hero-actions .btn {
         width: 100%;
     }
@@ -130,8 +146,10 @@ input.form-control::placeholder {
         flex-direction: column;
         align-items: stretch;
     }
+
     .hero-actions .btn {
-        width: calc(100% - 2rem); /* full viewport width minus side padding */
+        width: calc(100% - 2rem);
+        /* full viewport width minus side padding */
         display: inline-block;
         margin-left: 1rem;
         margin-right: 1rem;
@@ -261,13 +279,15 @@ input.form-control::placeholder {
     align-items: center;
     gap: 1rem;
     flex-wrap: nowrap;
-    overflow-x: auto; /* Enable horizontal scroll on small screens */
+    overflow-x: auto;
+    /* Enable horizontal scroll on small screens */
     scrollbar-width: thin;
     scrollbar-color: #0057ff #f2f6ff;
 }
 
 .responsive-card {
-    flex: 0 0 25rem; /* Fixed width for each card */
+    flex: 0 0 25rem;
+    /* Fixed width for each card */
     max-width: 25rem;
     min-width: 18rem;
     height: 370px;
@@ -286,6 +306,7 @@ input.form-control::placeholder {
     .carousel-flex {
         gap: 0.5rem;
     }
+
     .responsive-card {
         flex: 0 0 16rem;
         max-width: 16rem;
@@ -300,12 +321,14 @@ input.form-control::placeholder {
         padding-left: 1rem;
         padding-right: 1rem;
     }
+
     .responsive-card {
         flex: 0 0 85vw;
         max-width: 85vw;
         min-width: 70vw;
         height: auto;
     }
+
     .circle-btn.carousel-control-prev,
     .circle-btn.carousel-control-next {
         top: -40px;
@@ -348,17 +371,20 @@ input.form-control::placeholder {
     background-color: #fafbff;
     padding-top: 50px;
 }
-.section-seven h1{
+
+.section-seven h1 {
     font-size: 60px;
 }
-.small-blue{
+
+.small-blue {
     background: linear-gradient(to right, #0179fd, #0028c5);
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 5px 5px 5px 5px;
 }
-.section-eight{
+
+.section-eight {
     padding-top: 30px;
     padding-right: 30px;
     align-items: center;
@@ -366,42 +392,57 @@ input.form-control::placeholder {
 
 /* Remove horizontal overflow and make wide elements responsive on small screens */
 @media (max-width: 768px) {
-    html, body {
+
+    html,
+    body {
         overflow-x: hidden;
     }
+
     .section-one {
         background-position: center top;
         height: auto;
         min-height: 60vh;
     }
+
     .section-one .accelerate {
         font-size: 6.5vw;
     }
+
     img {
         max-width: 100%;
         height: auto;
     }
+
     .carousel-flex {
         padding-left: 0.5rem;
         padding-right: 0.5rem;
     }
+
     .responsive-card {
         min-width: 0;
         width: 100%;
         max-width: 100%;
     }
+
     .search {
-        width: 55vw; /* reduce search width on small screens */
+        width: 55vw;
+        /* reduce search width on small screens */
     }
 }
 
 @media (max-width: 576px) {
-    html, body {
+
+    html,
+    body {
         overflow-x: hidden;
     }
-    .start-button, .sign-button {
-        width: auto; /* allow buttons to size naturally inside hero */
+
+    .start-button,
+    .sign-button {
+        width: auto;
+        /* allow buttons to size naturally inside hero */
     }
+
     .section-one {
         padding: 1.5rem 0.5rem;
     }

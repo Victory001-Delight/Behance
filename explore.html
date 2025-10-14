@@ -13,63 +13,59 @@
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg position-sticky-top top-0 start-0 bg-white">
+    <header class="position-sticky top-0">
+        <nav class="first-nav navbar navbar-expand-lg start-0 bg-white">
         <div class="container-fluid">
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
                 aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <a class="navbar-brand me-auto" id="newtext" href="#"><img src="images/black behance.png" alt=""
+            <a class="navbar-brand me-auto" id="newtext" href="explore.html"><img src="images/black behance.png" alt=""
                     width="100px"></a>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="nav-link active text-black" aria-current="page" href="#">Explore</a>
+                        <a class="nav-link active text-black fw-semibold aria-current="page" href="explore.html">Explore</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-black" href="#">Find Jobs</a>
+                        <a class="nav-link text-black fw-semibold" href="https://www.behance.net/joblist?tracking_source=nav20">Find Jobs</a>
                     </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-black" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Hire Freelancers
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item text-black d-flex gap-2 align-items-center ps-3" href="#"><img
+                    <li class="nav-item dropdown parent-drop">
+                            <a class="nav-link dropdown-toggle fw-semibold text-black" href="hire.html" aria-expanded="false" id="">
+                                Hire Freelancers
+                            </a>
+                            <ul class="drop p-3">
+                                <a class="dropdown-item text-black d-flex gap-2 align-items-center" href="#"><img
                                         src="images/eos-icons--project-outlined.png" alt="" width="17px">My
-                                    Freelance Projects</a></li>
-                            <li><a class="dropdown-item text-black d-flex gap-2 align-items-center ps-3" href="#"><img
+                                    Freelance Projects</a>
+                                <a class="dropdown-item text-black d-flex gap-2 align-items-center" href="#"><img
                                         src="images/bitcoin-icons--search-filled.png" alt=""> Find
-                                    Creatives</a></li>
-                            <li><a class="dropdown-item text-black d-flex gap-2 align-items-center ps-3" href="#"><img
+                                    Creatives</a>
+                                <a class="dropdown-item text-black d-flex gap-2 align-items-center" href="#"><img
                                         src="images/bi--info-circle.png" alt="" width="17px"> Hiring on
-                                    Behance</a></li>
-                            <li><a class="dropdown-item text-black d-flex gap-2 align-items-center ps-3" href="#"><img
+                                    Behance</a>
+                                <a class="dropdown-item text-black d-flex gap-2 align-items-center" href="#"><img
                                         src="images/bi--plus-circle.png" alt="" width="17px"> Find
-                                    Creatives</a></li>
-                            <li>
+                                    Creatives</a>
                                 <hr class="dropdown-divider">
-                            </li>
-                            <div style="line-height: normal;">
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Logo Designers</a>
-                                </li>
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Brand Designers</a>
-                                </li>
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Website
-                                        Designers</a></li>
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Illustrators</a>
-                                </li>
-                                <li><a class="dropdown-item" href="#" style="font-size: small;">Social Media
-                                        Designers</a></li>
-                            </div>
-                        </ul>
-                    </li>
+                                <div class="p-2">
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Logo Designers</a>
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Brand Designers</a>
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Website
+                                        Designers</a>
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Illustrators</a>
+
+                                    <a class="dropdown-item" href="#" style="font-size: small;">Social Media
+                                        Designers</a>
+                                </div>
+                            </ul>
+                        </li>
                     <li class="nav-item">
                         <a class="nav-link disabled fw-light" id="newtext" aria-disabled="true">|</a>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-black" href="#" role="button" data-bs-toggle="dropdown"
+                        <a class="nav-link dropdown-toggle text-black fw-semibold" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
                             Career Resources
                         </a>
@@ -83,7 +79,7 @@
                     </li>
                 </ul>
                 <div class="d-flex gap-3 align-items-center">
-                    <button class="start-button" type="submit">Start Free Trial</button>
+                     <button class="start-button" type="submit"><a href="index.html" class="text-white text-decoration-none">Start Free Trial</a></button>
                     <button class="sign-button fw-semibold" type="submit">Sign In</button>
                     <img src="images/imgi_101_default.png" alt="" width="80px">
                 </div>
@@ -149,8 +145,8 @@
                 </div>
     </nav>
     <!-- carousel -->
-    <div class="d-flex gap-3 overflow-x-auto position-static" style="scrollbar-width:none">
-        <div style="">
+    <div class="d-flex gap-3 overflow-x-auto bg-white" style="scrollbar-width:none">
+        <div>
             <p style="width: 165px !important; height: 40px; border-radius: 10px; background-image: url(images/imgi_256_c66cf1214856981.Y3JvcCwxMzgyLDEwODEsMjcwLDA.png); background-size: cover;"
                 class="text-white d-flex align-items-center justify-content-center gap-2"><img
                     src="images/material-symbols-light--star-outline.png" alt="" width="30px"> For You</p>
@@ -305,6 +301,7 @@
                 style="width: 165px; height: 40px; border-radius: 10px;">Aero</p>
         </div>
     </div>
+    </header>
     <div class="col1 w-100 row g-3 ps-3 pe-3">
         <div class="img-div col-12 col-md-6 col-lg-3">
             <div>
@@ -585,105 +582,58 @@
     </div>
     </div>
     <div class=" section-eight w-100% bg-black">
-        <div class=" d-none d-lg-flex d-sm-block d-md-flex justify-content-between">
-            <div>
-                <img src="images/behancelogo-removebg-preview.png" alt="" width="200vw">
-            </div>
-            <div>
-                <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Built for Creatives</a> <br>
-                <br>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Try Behance Pro</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Find Inspiration</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Get Hired</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Sell Creative Assets</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Sell Freelance Services</a>
-            </div>
-            <div>
-                <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Find Talents</a> <br> <br>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Post a Job</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Graphic Designers</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Photographers</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Video Editors</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Web Designers</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Illustrators</a>
-            </div>
-            <div>
-                <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Behance</a> <br> <br>
-                <a href="" class="text-white text-decoration-none d-block mb-3">About Behance</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Adobe Portfolio</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Download the App</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Blog</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Careers</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Help Centers</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Contact Us</a>
-                <a href="" class="text-white text-decoration-none d-block mb-3">Log In</a>
-            </div>
-            <div>
-                <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Social</a> <br> <br>
-                <a href="" class="text-white text-decoration-none d-block mb-3"><img src="images/mage--instagram-square.png"
-                        alt=""> Instagram</a>
-                <a href="" class="text-white text-decoration-none mb-3 d-block"><img
-                        src="images/ant-design--twitter-circle-filled.png" alt=""> Twitter</a>
-                <a href="" class="text-white text-decoration-none mb-3 d-block"><img
-                        src="images/basil--pinterest-outline.png" alt=""> Pinterest</a>
-                <a href="" class="text-white text-decoration-none mb-3 d-block"><img src="images/ic--round-facebook.png"
-                        alt=""> Facebook</a>
-                <a href="" class="text-white text-decoration-none mb-3 d-block"><img
-                        src="images/entypo-social--linkedin-with-circle.png" alt=""> LinkedIn</a>
-            </div>
-        </div>
-        <!-- Phone Version -->
-        <div class=" section-eight w-100% bg-black">
-            <div class="d-sm-flex d-md-none d-lg-none flex-column align-items-center justify-content-between">
-                <div class="text-center">
+        <div>
+            <div
+                class="text-lg-start text-md-start text-center mt-lg-0 mt-md-0 mt-3 d-lg-flex d-md-block d-block justify-content-between">
+                <div>
                     <img src="images/behancelogo-removebg-preview.png" alt="" width="200vw">
                 </div>
                 <div>
                     <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Built for Creatives</a>
-                    <br> <br>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Try Behance Pro</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Find Inspiration</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Get Hired</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Sell Creative Assets</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Sell Freelance
-                        Services</a>
+                    <br>
+                    <br>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Try Behance Pro</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Find Inspiration</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Get Hired</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Sell Creative Assets</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Sell Freelance Services</a>
                 </div>
                 <div>
                     <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Find Talents</a> <br>
                     <br>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Post a Job</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Graphic Designers</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Photographers</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Video Editors</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Web Designers</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Illustrators</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Post a Job</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Graphic Designers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Photographers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Video Editors</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Web Designers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Illustrators</a>
                 </div>
                 <div>
                     <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Behance</a> <br> <br>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">About Behance</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Adobe Portfolio</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Download the App</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Blog</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Careers</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Help Centers</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Contact Us</a>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center">Log In</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">About Behance</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Adobe Portfolio</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Download the App</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Blog</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Careers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Help Centers</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Contact Us</a>
+                    <a href="" class="text-white text-decoration-none d-block mb-3">Log In</a>
                 </div>
                 <div>
                     <a href="" class="text-white text-decoration-none fw-bold fs-5 text-center">Social</a> <br> <br>
-                    <a href="" class="text-white text-decoration-none d-block mb-3 text-center"><img
+                    <a href="" class="text-white text-decoration-none d-block mb-3"><img
                             src="images/mage--instagram-square.png" alt=""> Instagram</a>
-                    <a href="" class="text-white text-decoration-none mb-3 d-block text-center"><img
+                    <a href="" class="text-white text-decoration-none mb-3 d-block"><img
                             src="images/ant-design--twitter-circle-filled.png" alt=""> Twitter</a>
-                    <a href="" class="text-white text-decoration-none mb-3 d-block text-center"><img
+                    <a href="" class="text-white text-decoration-none mb-3 d-block"><img
                             src="images/basil--pinterest-outline.png" alt=""> Pinterest</a>
-                    <a href="" class="text-white text-decoration-none mb-3 d-block text-center"><img
+                    <a href="" class="text-white text-decoration-none mb-3 d-block"><img
                             src="images/ic--round-facebook.png" alt=""> Facebook</a>
-                    <a href="" class="text-white text-decoration-none mb-3 d-block text-center"><img
+                    <a href="" class="text-white text-decoration-none mb-3 d-block"><img
                             src="images/entypo-social--linkedin-with-circle.png" alt=""> LinkedIn</a>
                 </div>
             </div>
-            <hr class="border border-1 border-white mx-auto w-75">
+            <hr class="border border-1 border-white mx-auto">
             <div class="d-none d-md-flex d-lg-flex d-xl-flex ps-5 align-items-center justify-content-between">
                 <img src="images/logos--adobe.png" alt="">
                 <div> <small class="text-white">© 2025 Adobe Inc. All rights reserved.</small></div>
@@ -703,7 +653,7 @@
                 class="d-sm-flex d-md-none d-lg-none flex-column justify-content-center align-items-center text-center">
                 <img src="images/logos--adobe.png" alt="">
                 <div> <small class="text-white">© 2025 Adobe Inc. All rights reserved.</small></div>
-                <div class="d-flex gap-3">
+                <div class="d-flex gap-3 text-center justify-content-center">
                     <a href="" class="text-white text-decoration-none">English</a>
                     <a href="https://www.adobe.com/legal/terms.html" class="text-white text-decoration-none">TOU</a>
                     <a href="https://www.adobe.com/privacy.html" class="text-white text-decoration-none">Privacy</a>
